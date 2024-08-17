@@ -16,7 +16,7 @@ A boilerplate/starter project for quickly building RESTful APIs using Node.js, E
         - Update personal information:
         - Reset password:
         - Delete account:
-2. Admin
+2. [Admin API Documentation](https://github.com/montasim/node-express-boilerplate/wiki/Admin-API#admin-api-documentation)
     - Admin
         - Create admin: `POST /api/{{VERSION}}/admin`
         - Verify admin request using email: `GET /api/{{VERSION}}/admin/verify/verification-token`
