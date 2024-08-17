@@ -4,7 +4,7 @@ A boilerplate/starter project for quickly building RESTful APIs using Node.js, E
 #### APIs
 
 1. User
-    - [Auth]()
+    - [Authentication API Documentation](https://github.com/montasim/node-express-boilerplate/wiki/Authentication-API)
         - Signup: `POST /api/{{VERSION}}/auth/signup`
         - Verify signup using email: `GET /api/{{VERSION}}/auth/verify/verification-token`
         - Login: `POST /api/{{VERSION}}/auth/login`
@@ -25,7 +25,7 @@ A boilerplate/starter project for quickly building RESTful APIs using Node.js, E
         - Resend password reset email: `GET /api/{{VERSION}}/admin/resend-verification/token-id`
         - Reset password: `PUT /api/{{VERSION}}/admin/reset-password/verification-token`
         - Logout: `GET /api/{{VERSION}}/admin/logout`
-    - Permission
+    - [Permissions Management API](https://github.com/montasim/node-express-boilerplate/wiki/Permissions-Management-API)
         - Create permission: `POST /api/{{VERSION}}/permissions`
         - Create default permission: `POST /api/{{VERSION}}/permissions/default`
         - Get all permissions: `GET /api/{{VERSION}}/permissions`
@@ -33,7 +33,7 @@ A boilerplate/starter project for quickly building RESTful APIs using Node.js, E
         - Update permission by ID: `PUT /api/{{VERSION}}/permissions/permission-id`
         - Delete permission by ID: `DELETE /api/{{VERSION}}/permissions/permission-id`
         - Delete permission by list: `DELETE /api/{{VERSION}}/permissions?ids=permission-id1,permission-id2`
-    - Role
+    - [Role Management API](https://github.com/montasim/node-express-boilerplate/wiki/Role-Management-API)
         - Create role: `POST /api/{{VERSION}}/roles`
         - Create default role: `POST /api/{{VERSION}}/roles/default`
         - Get all roles: `GET /api/{{VERSION}}/roles`
