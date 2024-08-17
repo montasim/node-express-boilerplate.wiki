@@ -1,4 +1,4 @@
-# Admin API Documentation
+## Admin API Documentation
 
 ### Create New Admin
 
